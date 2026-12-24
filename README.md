@@ -72,12 +72,14 @@ pip install ".[test]"
 pytest
 ```
 
-Tested with:
+Tested with (all 22 tests passing):
 
-| Python | Biopython | Result |
+| Python | Biopython | Where |
 | --- | --- | --- |
-| 3.9 | 1.80 | 22 tests passed |
-| 3.13 | 1.89 | 22 tests passed |
+| 3.9 | 1.80 | clean install from the built package, Linux |
+| 3.10, 3.11 | 1.80 | GitHub Actions, on every push |
+| 3.12, 3.13 | latest release | GitHub Actions, on every push |
+| 3.13 | 1.89 | clean install from the built package, Linux |
 
 ## How AI was used
 
