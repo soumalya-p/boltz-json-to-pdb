@@ -14,7 +14,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - python: "3.9"
+          - python: "3.10"
             biopython: "biopython==1.80"
           - python: "3.11"
             biopython: "biopython==1.80"
@@ -23,8 +23,8 @@ jobs:
           - python: "3.13"
             biopython: "biopython"
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: ${{ matrix.python }}
       - name: Install
