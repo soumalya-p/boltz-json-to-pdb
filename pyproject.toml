@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boltz-json-to-pdb"
+version = "0.2.0"
+description = "Convert Boltz predictions downloaded as JSON from Rowan into PDB or mmCIF files"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Soumalya Pramanik", email = "soumalya@umich.edu"}]
+requires-python = ">=3.9"
+dependencies = ["biopython>=1.80"]
+keywords = ["boltz", "rowan", "structure prediction", "pdb", "mmcif", "biopython"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Development Status :: 4 - Beta",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7", "gemmi>=0.6"]
+
+[project.scripts]
+boltz-json-to-pdb = "boltz_json_to_pdb.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/soumalya-p/boltz-json-to-pdb"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

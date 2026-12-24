@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "boltz-json-to-pdb"
+version: 0.2.0
+date-released: 2026-12-24
+license: MIT
+repository-code: "https://github.com/soumalya-p/boltz-json-to-pdb"
+authors:
+  - family-names: Pramanik
+    given-names: Soumalya
+    affiliation: University of Michigan
+    orcid: "https://orcid.org/0000-0002-2358-8455"
